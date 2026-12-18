@@ -1,0 +1,88 @@
+
+/* Basic page settings */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main heading */
+h1 {
+    background-color: #173b65;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+
+/* Subheadings */
+h2 {
+    color: #173b65;
+    text-align: center;
+}
+
+h3 {
+    color: #2874a6;
+    text-align: center;
+}
+
+/* Paragraph design */
+p {
+    text-align: center;
+    font-size: 17px;
+    margin: 15px 30px;
+}
+
+/* Career objective section */
+h2:last-of-type {
+    margin-top: 35px;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #102b49;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Button Styling */
+
+button {
+    background-color: #1e4976;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 15px;
+}
+
+/* Button Hover Effect */
+
+button:hover {
+    background-color: #102f50;
+}
+
+/* jQuery Message Styling */
+
+#message {
+    color: #1e4976;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px;
+}
